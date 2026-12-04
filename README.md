@@ -1,17 +1,17 @@
+# Peanut-Butter Banana Oat Pancakes
+
 [![Bounty](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 [![Rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/Nghyuu/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6-entry/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 [![Reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/Nghyuu/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6-entry/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 
-# Sunrise Cheesy Egg Toast
+Entry for the make.fun competition **Fridge Raid Breakfast: The $5 Student Recipe Contest** (`u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6`).
 
-Entry for [Fridge Raid Breakfast: The $5 Student Recipe Contest](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6) on make.fun.
+The dish is **Peanut-Butter Banana Oat Pancakes**: fluffy oat pancakes made in one pan from oats, banana, egg, milk and peanut butter, served with a drizzle of honey or extra peanut butter. Cheap (well under $5), one pan and a hob, about 10 minutes, roughly 29 g protein per serving.
 
-A 10-minute, high-protein student breakfast from a basic fridge: creamy scrambled eggs with tomato and spinach, piled on golden toast with melted cheddar and a spoon of Greek yogurt on the side. One pan, one hob, about 26 g of protein per serving.
-
-## Run it
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
 ```
 
-This writes the recipe to `$MAKEFUN_OUTPUT_DIR/entry.txt` (789 characters, UTF-8).
+The program writes a single file, `entry.txt`, containing the full recipe: a catchy name, an ingredient list with amounts for one serving, numbered steps in order, and a rough protein figure per serving.
